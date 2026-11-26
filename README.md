@@ -3,107 +3,78 @@
 </div>
 
 <div align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/SachinthaX/SachinthaX/blob/main/[your-gif].gif?raw=true">
-    <img src="https://github.com/SachinthaX/SachinthaX/blob/main/[your-gif].gif?raw=true" width="200" style="border-radius: 50%; box-shadow: 0 0 15px #00ffcc;" />
-  </a>
+  <img src="https://github.com/SachinthaX/SachinthaX/blob/main/coding-animation.gif?raw=true" width="180" alt="coding animation" />
 </div>
 
-<div align="center">
-  <img src="https://github.com/SachinthaX/SachinthaX/blob/main/coding-animation.gif?raw=true" width="180" style="display: inline-block;">
-</div>
+# <div align="center">👋 Hi there, I'm Nipuna Sachintha</div>
 
-# <div align="center">👋 Hello, I'm Nipuna Sachintha</div>
-
-<div align="center"><strong>Passionate Developer | Tech Enthusiast | Lifelong Learner</strong></div>
+<div align="center"><strong>IT Graduate | Full-Stack Developer | Tech Enthusiast</strong></div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Full-stack+Developer;UI%2FUX+Enthusiast;Open-Source+Contributor;Tech+Writer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=500&lines=IT+Graduate;Full-Stack+Developer;Problem+Solver;Always+Learning" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SachinthaX&label=Profile%20views&color=0e75b6&style=flat" alt="yourusername" />
+  <a href="https://www.linkedin.com/in/h-n-sachintha/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nipunasachintha77@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SachinthaX&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 <hr>
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a passionate software developer with a strong interest in full-stack web development. My journey in tech has been driven by curiosity and a desire to create meaningful solutions.
+I'm an Information Technology graduate based in Sri Lanka 🇱🇰. I enjoy building web applications and solving technical problems, from writing the code to deploying and maintaining it.
 
-### 💡 What I Do
+### What I Do
 
-- **Software Development**: Building robust and scalable applications with modern technologies
-- **Problem Solving**: Tackling complex challenges with efficient and elegant solutions
-- **Continuous Learning**: Always expanding my knowledge and staying updated with the latest tech trends
+- **Software Development**: Building full-stack web applications with modern technologies
+- **Deployment and Automation**: Setting up environments and automating workflows with CI/CD
+- **Problem Solving**: Finding and fixing issues in live applications
+- **Continuous Learning**: Exploring new tools and technologies across development, cloud, and networking
 
-### 🎯 Goals
+### My Goals
 
-I'm dedicated to crafting clean, efficient code and creating technologies that make a positive impact. Looking forward to collaborating on innovative projects and contributing to the developer community.
+I'm looking to grow in the IT field by working on real-world projects, learning from experienced teams, and building reliable solutions. Open to collaborating and new opportunities.
 
 <hr>
 
-## 🛠️ Skills & Technologies
+## 🛠️ Tech Stack
 
 ### Languages
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,php,html,css" alt="Languages" />
 
 ### Frameworks & Libraries
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,spring,tailwind" alt="Frameworks" />
 
 ### Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="Databases" />
 
-### Tools & Platforms
+### Cloud, DevOps & Tools
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git,githubactions,postman,figma" alt="Tools" />
 
 <hr>
 
-## 🌐 Connect With Me
+## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/h-n-sachintha/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  
-  <a href="mailto:nipunasachintha77@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SachinthaX&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinthaX&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
 <hr>
 
-
-## 💰 Support Me
+## 💰 Support My Work
 
 <p align="center">
-  <a href="https://buymeacoffee.com/sachinthax" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
+  <a href="https://buymeacoffee.com/sachinthax" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee" /></a>
 </p>
-
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
