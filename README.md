@@ -45,11 +45,11 @@ I'm looking to grow in the IT field by working on real-world projects, learning 
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,php,html,css" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,php,c" alt="Languages" />
 
 ### Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,spring,tailwind" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,nestjs,fastapi,spring" alt="Frameworks" />
 
 ### Databases
 
